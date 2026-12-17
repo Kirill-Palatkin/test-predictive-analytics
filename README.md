@@ -41,6 +41,12 @@ python -m venv .venv
 .venv\Scripts\activate
 ```
 
+Активация в Linux:
+
+```bash
+source .venv/bin/activate
+```
+
 Установка зависимостей:
 
 ```bash
